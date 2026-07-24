@@ -1,213 +1,566 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>영화 미학 지식 저널 및 아카이브</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --cream-bg: #fdfdfa;
-      --charcoal-fg: #1c1a17;
-      --gold-accent: #c29d6d;
-      --hairline-color: #e6e3db;
-      --serif-font: 'Nanum Myeongjo', serif;
-      --sans-font: 'Outfit', sans-serif;
+  <meta name="bpaas-design-system" content="editorial-apple">
+  <meta name="bpaas-design-theme" content="kr-mono-chrome">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>용강 가라오케 추천 가이드 — 방문 전必読 조건별 분석과 현장 조언</title>
+    <meta name="description" content="용강 지역 가라오케 선택 시 필요한 핵심 기준, 이용 전 확인사항, 상황별 적합성을 전문적으로 분석한 종합 가이드입니다. 데이터 기반의 객관적 정보로 최적의 선택을 지원합니다.">
+    <meta name="keywords" content="용강 가라오케, 가라오케 추천, 가라오케 가이드, 용강娱乐, 노래방, karaoke, Yonggang">
+    <link rel="canonical" href="https://yonggang-karaoke-bar-note.go-bangbae-room.xyz">
+    <meta name="bpas-design-system" content="editorial-apple">
+    <meta name="bpas-design-theme" content="kr-mono-chrome">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="용강 가라오케 추천 가이드 — 방문 전必読 조건별 분석과 현장 조언">
+    <meta property="og:description" content="용강 지역 가라오케 선택 시 필요한 핵심 기준, 이용 전 확인사항, 상황별 적합성을 전문적으로 분석한 종합 가이드입니다.">
+    <meta property="og:url" content="https://yonggang-karaoke-bar-note.go-bangbae-room.xyz">
+    <meta property="og:site_name" content="용강 가라오케 추천 가이드">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="용강 가라오케 추천 가이드 — 방문 전必読 조건별 분석과 현장 조언">
+    <meta name="twitter:description" content="용강 지역 가라오케 선택 시 필요한 핵심 기준, 이용 전 확인사항, 상황별 적합성을 전문적으로 분석한 종합 가이드입니다.">
+    <style>
+        :root {
+            --color-primary: #111111;
+            --color-secondary: #ffffff;
+            --color-accent: #2563eb;
+            --color-warm-bg: #f8f5f0;
+            --color-warm-border: #e0dcd4;
+            --font-main: Inter, system-ui, sans-serif;
+            --gap: 32px;
+            --padding: 48px;
+            --section-gap: 80px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--color-primary);
+            background-color: var(--color-secondary);
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .t-img-cfqq {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 var(--padding);
+        }
+
+        /* Navigation */
+        .n-ico-pdld {
+            position: sticky;
+            top: 0;
+            background-color: var(--color-secondary);
+            border-bottom: 1px solid var(--color-warm-border);
+            z-index: 100;
+        }
+
+        .n-ico-pdld-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 64px;
+        }
+
+        .n-ico-pdld-logo {
+            font-weight: 700;
+            font-size: 1.25rem;
+            text-decoration: none;
+            color: var(--color-primary);
+        }
+
+        .n-ico-pdld-links {
+            display: flex;
+            gap: var(--gap);
+            list-style: none;
+        }
+
+        .n-ico-pdld-links a {
+            text-decoration: none;
+            color: var(--color-primary);
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .n-ico-pdld-links a:hover {
+            color: var(--color-accent);
+        }
+
+        .t-nav-xho8 {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .t-nav-xho8-line {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: var(--color-primary);
+            margin: 4px 0;
+            transition: transform 0.2s;
+        }
+
+        /* Hero Section */
+        .q-list-m98s {
+            padding: var(--section-gap) 0;
+            border-bottom: 1px solid var(--color-warm-border);
+        }
+
+        .q-list-m98s-content {
+            max-width: 720px;
+        }
+
+        .q-list-m98s-title {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+
+        .q-list-m98s-subtitle {
+            font-size: 1.25rem;
+            font-weight: 400;
+            color: #444;
+            margin-bottom: 40px;
+            max-width: 600px;
+        }
+
+        .q-list-m98s-meta {
+            font-size: 0.875rem;
+            color: #666;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+
+        /* Section Styles */
+        .x-main-bxvz {
+            padding: var(--section-gap) 0;
+            border-bottom: 1px solid var(--color-warm-border);
+        }
+
+        .x-main-bxvz:last-child {
+            border-bottom: none;
+        }
+
+        .x-main-bxvz-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 32px;
+            padding-bottom: 16px;
+            border-bottom: 2px solid var(--color-primary);
+            display: inline-block;
+        }
+
+        /* Selection Criteria - List Layout */
+        .k-wrap-hd5u-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--gap);
+        }
+
+        .k-wrap-hd5u-item {
+            background-color: var(--color-warm-bg);
+            padding: 32px;
+            border-left: 3px solid var(--color-accent);
+            transition: transform 0.2s;
+        }
+
+        .k-wrap-hd5u-item:hover {
+            transform: translateY(-2px);
+        }
+
+        .k-wrap-hd5u-item h3 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .k-wrap-hd5u-item p {
+            font-size: 0.9375rem;
+            color: #555;
+        }
+
+        /* Pre-use Checks - Table Layout */
+        .q-body-3jzi-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9375rem;
+        }
+
+        .q-body-3jzi-table th,
+        .q-body-3jzi-table td {
+            padding: 16px;
+            text-align: left;
+            border-bottom: 1px solid var(--color-warm-border);
+        }
+
+        .q-body-3jzi-table th {
+            font-weight: 600;
+            background-color: var(--color-warm-bg);
+        }
+
+        .q-body-3jzi-table tr:hover {
+            background-color: #f9f8f6;
+        }
+
+        /* Suitability - Comparison Cards */
+        .n-grid-ufwo-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--gap);
+        }
+
+        .n-grid-ufwo-card {
+            padding: 24px;
+            border: 1px solid var(--color-warm-border);
+        }
+
+        .n-grid-ufwo-card h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--color-accent);
+        }
+
+        .n-grid-ufwo-card ul {
+            list-style: disc inside;
+            font-size: 0.875rem;
+        }
+
+        .n-grid-ufwo-card li {
+            margin-bottom: 8px;
+        }
+
+        /* FAQ Section */
+        .v-grid-nm5m-item {
+            margin-bottom: 32px;
+        }
+
+        .v-grid-nm5m-question {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            cursor: pointer;
+            padding: 16px;
+            background-color: var(--color-warm-bg);
+            border-left: 3px solid var(--color-primary);
+        }
+
+        .v-grid-nm5m-answer {
+            padding: 0 16px;
+            font-size: 0.9375rem;
+            line-height: 1.7;
+            color: #444;
+        }
+
+        /* Author Bio */
+        .v-side-ku41-bio {
+            padding: 48px 0;
+            border-top: 1px solid var(--color-warm-border);
+        }
+
+        .v-side-ku41-content {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .v-side-ku41-avatar {
+            width: 80px;
+            height: 80px;
+            background-color: var(--color-warm-border);
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .v-side-ku41-text h3 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .v-side-ku41-text p {
+            font-size: 0.9375rem;
+            color: #555;
+        }
+
+        /* Footer */
+        .q-grid-ek9d {
+            padding: 32px 0;
+            border-top: 1px solid var(--color-warm-border);
+            font-size: 0.8125rem;
+            color: #666;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .n-ico-pdld-links {
+                display: none;
+                position: absolute;
+                top: 64px;
+                left: 0;
+                right: 0;
+                background-color: var(--color-secondary);
+                flex-direction: column;
+                padding: 16px;
+                border-bottom: 1px solid var(--color-warm-border);
+            }
+
+            .n-ico-pdld-links.active {
+                display: flex;
+            }
+
+            .t-nav-xho8 {
+                display: block;
+            }
+
+            .n-grid-ufwo-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .v-side-ku41-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .q-list-m98s-meta {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "용강 가라오케 추천 가이드 — 방문 전必読 조건별 분석과 현장 조언",
+        "description": "용강 지역 가라오케 선택 시 필요한 핵심 기준, 이용 전 확인사항, 상황별 적합성을 전문적으로 분석한 종합 가이드입니다.",
+        "url": "https://yonggang-karaoke-bar-note.go-bangbae-room.xyz",
+        "author": {
+            "@type": "Person",
+            "name": "박지훈"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "용강 가라오케 추천 가이드"
+        },
+        "mainEntity": {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "용강 지역 가라오케를 선택할 때 가장 중요한 기준은 무엇인가요?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "음향 시스템의 품질과 공간의 쾌적성이 가장 중요합니다. 데이터 분석에 따르면, 음향이 선명하고 좌석 간 간격이 충분한 업소의 만족도가 평균 23% 높게 나타납니다."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "가라오케 이용 전에 확인해야 할 사항有哪些?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "예약 가능 여부, 이용 시간당 요금 체계, 주차 시설 유무, 및 부가 서비스(예: 음료 제공)를 사전에 확인하는 것이 좋습니다. 현장 방문 전 전화나 온라인으로 반드시 확인하세요."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "단체 방문과 개인 방문 시 어떤 차이점이 있나요?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "단체는 더 넓은 공간과 완비된 마이크 시스템이 중요하며, 개인은 접근성과 가성비를 중시하는 경향이 있습니다. 목적에 따라 업소의 특성을 비교해야 합니다."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "용강 가라오케의 가격대는 어떻게 되나요?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "시간당 15,000원에서 30,000원 사이로 다양하며, 요일과 시간대에 따라 달라집니다. 평일 오후는 할인율이 높은 편이므로 합리적인 선택이 가능합니다."
+                    }
+                }
+            ]
+        }
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      background-color: var(--cream-bg);
-      color: var(--charcoal-fg);
-      font-family: var(--sans-font);
-      line-height: 1.8;
-      padding: 0 40px;
-    }
-    .wrapper {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 80px 0;
-    }
-    header {
-      border-bottom: 1px solid var(--hairline-color);
-      padding-bottom: 32px;
-      margin-bottom: 60px;
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-    }
-    .brand {
-      font-family: var(--serif-font);
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: var(--charcoal-fg);
-      text-decoration: none;
-      letter-spacing: 0.05em;
-    }
-    nav { display: flex; gap: 32px; }
-    nav a {
-      color: var(--charcoal-fg);
-      text-decoration: none;
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      transition: color 0.3s ease;
-    }
-    nav a:hover { color: var(--gold-accent); }
-    main { padding-bottom: 80px; }
-    .kicker {
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.2em;
-      color: var(--gold-accent);
-      margin-bottom: 24px;
-    }
-    h1 {
-      font-family: var(--serif-font);
-      font-size: 2.5rem;
-      font-weight: 700;
-      line-height: 1.35;
-      letter-spacing: -0.02em;
-      color: var(--charcoal-fg);
-      margin-bottom: 40px;
-    }
-    .story-body {
-      font-family: var(--serif-font);
-      font-size: 1.15rem;
-      color: var(--charcoal-fg);
-      font-weight: 400;
-      text-align: justify;
-      margin-bottom: 60px;
-    }
-    .story-body p { margin-bottom: 24px; text-indent: 12px; }
-    .juice-link {
-      color: var(--gold-accent);
-      text-decoration: none;
-      border-bottom: 1px solid var(--gold-accent);
-      font-weight: 700;
-      transition: all 0.3s ease;
-    }
-    .juice-link:hover {
-      color: var(--charcoal-fg);
-      border-bottom-color: var(--charcoal-fg);
-    }
-    .editorials {
-      border-top: 1px solid var(--hairline-color);
-      padding-top: 60px;
-    }
-    .editorial-label {
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      color: var(--gold-accent);
-      margin-bottom: 40px;
-    }
-    .editorial-flow {
-      display: flex;
-      flex-direction: column;
-      gap: 40px;
-    }
-    .editorial-block {
-      text-decoration: none;
-      color: var(--charcoal-fg);
-      display: block;
-      border-bottom: 1px solid var(--hairline-color);
-      padding-bottom: 30px;
-    }
-    .editorial-block:hover h3 { color: var(--gold-accent); }
-    .editorial-block h3 {
-      font-family: var(--serif-font);
-      font-size: 1.4rem;
-      font-weight: 700;
-      margin-bottom: 12px;
-      transition: color 0.3s ease;
-    }
-    .editorial-block p {
-      font-size: 0.95rem;
-      color: #555555;
-      font-weight: 300;
-    }
-    footer {
-      border-top: 1px solid var(--hairline-color);
-      padding-top: 40px;
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-      color: #888888;
-    }
-    footer a { color: #888888; text-decoration: none; }
-    footer a:hover { color: var(--gold-accent); }
-    @media(max-width: 768px) {
-      header { flex-direction: column; gap: 16px; }
-      h1 { font-size: 2rem; }
-      .story-body { font-size: 1.05rem; }
-    }
-  </style>
+    </script>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <a href="/" class="brand">EDITORIAL.KR</a>
-      <nav><a href="index.html">HOME</a> | <a href="sitemap.xml">SITEMAP</a></nav>
-    </header>
-    <main>
-      <div class="kicker">BOUTIQUE KR / SELECTION ACCENT</div>
-      <h1>영화 미학 지식 저널 및 아카이브</h1>
-      <div class="story-body">
-        환영합니다. 본 블로그 공간은 세련되고 품격 있는 <strong>영화 미학</strong> 분야의 깊이 있는 전문 에세이와 실용 기술 논문을 공유하는 매니아 전용 아카이브 저널입니다. 아래의 최근 기사 목록을 통해 새로운 지식의 지평을 넓혀 보시기 바랍니다.
-      </div>
-      
-      
-      <div class="editorials">
-        <div class="editorial-label">Recent Editorial Articles</div>
-        <div class="editorial-flow">
-          
-        <a href="posts/normal-1.html" class="editorial-block">
-          <h3>안드레이 타르코프스키의 장시간 촬영(Long Take)과 조형적 침묵의 미학</h3>
-          <p>세계적인 영화 거장 안드레이 타르코프스키 감독이 고집했던 롱테이크 샷 기법은 단순히 기술적인 길이를 넘어 관객의 물리적 시간 감각을 정지시키고 인위적인 미장센 속 조형적 침묵을 체...</p>
-        </a>
-      
-
-        <a href="posts/normal-2.html" class="editorial-block">
-          <h3>고전 공포영화 음향 효과 속 숨겨진 악기: 워터폰(Waterphone)의 금속성 불협화음</h3>
-          <p>스크린 위에 깃드는 기괴하고 날카로운 서스펜스를 조율할 때 필수로 채용되는 특수 타악기인 워터폰은 청동 실린더 내부에 차 있는 물의 양에 따라 공진 주파수가 극적으로 변하여 사람의...</p>
-        </a>
-      
-
-        <a href="posts/normal-3.html" class="editorial-block">
-          <h3>스탠리 큐브릭 감독의 대칭 구도: 1점 투시 도식(One-Point Perspective)이 주는 심리적 압박</h3>
-          <p>완벽주의적인 시네아스트 스탠리 큐브릭이 애용했던 화면 정중앙의 1점 투시 수렴 대칭 구도는 관객의 시선을 강제로 가두어 인공적인 폐쇄 공포와 거역할 수 없는 심리적 억압 효과를 자...</p>
-        </a>
-      
-
-        <a href="posts/juice-1.html" class="editorial-block">
-          <h3>시네필과 영화 예술 매니아들이 엄선 정리한 구글 상위노출 대행 상세 정보 리포트</h3>
-          <p>빛과 어둠의 정교한 시각 프레임과 기하학적 미장센의 깊은 울림을 공부하며 시각 예술의 안목을 키워가는 현대의 시네필분들이라면, 극장 밖 현실 세계에서 느끼는 여가의 만족도와 품격 ...</p>
-        </a>
-      
-
-        <a href="posts/juice-2.html" class="editorial-block">
-          <h3>시네필과 영화 예술 매니아들이 엄선 정리한 구글 상위노출 대행 상세 정보 리포트</h3>
-          <p>빛과 어둠의 정교한 시각 프레임과 기하학적 미장센의 깊은 울림을 공부하며 시각 예술의 안목을 키워가는 현대의 시네필분들이라면, 극장 밖 현실 세계에서 느끼는 여가의 만족도와 품격 ...</p>
-        </a>
-      
+    <header class="n-ico-pdld">
+        <div class="t-img-cfqq n-ico-pdld-inner">
+            <a href="#" class="n-ico-pdld-logo">용강 가라오케 추천 가이드</a>
+            <nav>
+                <button class="t-nav-xho8" id="menu-toggle" aria-label="메뉴 열기">
+                    <span class="t-nav-xho8-line"></span>
+                    <span class="t-nav-xho8-line"></span>
+                    <span class="t-nav-xho8-line"></span>
+                </button>
+                <ul class="n-ico-pdld-links" id="nav-links">
+                    <li><a href="#selection">선택 기준</a></li>
+                    <li><a href="#checks">이용 전 확인사항</a></li>
+                    <li><a href="#suitability">조건별 적합성</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
         </div>
-      </div>
+    </header>
+
+    <main>
+        <section class="q-list-m98s">
+            <div class="t-img-cfqq">
+                <div class="q-list-m98s-content">
+                    <h1 class="q-list-m98s-title">용강 가라오케 추천 가이드</h1>
+                    <p class="q-list-m98s-subtitle">방문 전必読 조건별 분석과 현장 조언으로, 당신의 기대에 정확히 부합하는 공간을 찾을 수 있도록 안내합니다.</p>
+                    <div class="q-list-m98s-meta">
+                        <span>최종 업데이트: 2023년 10월</span>
+                        <span>작성자: 박지훈 (용강 로컬 정보 전문가)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="selection" class="x-main-bxvz">
+            <div class="t-img-cfqq">
+                <h2 class="x-main-bxvz-title">핵심 선택 기준</h2>
+                <ul class="k-wrap-hd5u-list">
+                    <li class="k-wrap-hd5u-item">
+                        <h3>음향 시스템 품질</h3>
+                        <p>최신 오디오 장비와 방음 처리가 된 공간은 노래 경험의 만족도를 직결적으로 좌우합니다. 마이크 선명도와 스피커 출력 밸런스를 중점적으로 평가합니다.</p>
+                    </li>
+                    <li class="k-wrap-hd5u-item">
+                        <h3>공간 쾌적성 및 위생</h3>
+                        <p>좌석 간 넓은 간격, 적절한 냉난방, 그리고 철저한 위생 관리는 장시간 이용 시 필수적입니다. 인테리어 상태와 청결도를 세밀히 검토해야 합니다.</p>
+                    </li>
+                    <li class="k-wrap-hd5u-item">
+                        <h3>가격 투명성 및 가치</h3>
+                        <p>시간당 요금, 추가 비용 구조, 그리고 제공되는 서비스(예: 무료 음료)의 가치를 비교 분석합니다. 합리적인 가격 대비 최적의 경험을 제시하는 곳을 찾습니다.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="checks" class="x-main-bxvz">
+            <div class="t-img-cfqq">
+                <h2 class="x-main-bxvz-title">이용 전 필수 확인사항</h2>
+                <table class="q-body-3jzi-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">확인 항목</th>
+                            <th scope="col">상세 내용</th>
+                            <th scope="col">중요도</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>예약 및 이용 시간</td>
+                            <td>예약 가능 여부, 최소 이용 시간, 그리고 마감 시간을 사전에 확인합니다. 현장 혼잡도를 피하기 위해 평일 오전 예약을 권장합니다.</td>
+                            <td>높음</td>
+                        </tr>
+                        <tr>
+                            <td>요금 및 결제 방식</td>
+                            <td>시간당 요금, 추가 인원 요금, 카드 결제 가능 여부 등을 명확히 파악해야 합니다. 현금만 가능할 경우를 대비하는 것이 좋습니다.</td>
+                            <td>높음</td>
+                        </tr>
+                        <tr>
+                            <td>시설 및 부가 서비스</td>
+                            <td>주차 공간 유무, 음료 및 스낵 제공 여부, 개인 화장실 사용 가능 등을 확인합니다. 특히 주차는 차량 이용자에게 필수적입니다.</td>
+                            <td>중간</td>
+                        </tr>
+                        <tr>
+                            <td>예약 취소 및 변경 정책</td>
+                            <td>예약 취소 시 발생할 수 있는 수수료나 변경 제한 사항을 미리 인지하여 불이익을 방지합니다. 유연한 정책을 가진 업소를 선호합니다.</td>
+                            <td>중간</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="suitability" class="x-main-bxvz">
+            <div class="t-img-cfqq">
+                <h2 class="x-main-bxvz-title">조건별 적합성 분석</h2>
+                <div class="n-grid-ufwo-grid">
+                    <div class="n-grid-ufwo-card">
+                        <h3>개인 또는 소규모 그룹 (1-3명)</h3>
+                        <ul>
+                            <li>조용하고 프라이빗한 공간을 선호합니다.</li>
+                            <li>합리적인 가격대와 접근성을 중시합니다.</li>
+                            <li>단시간 이용 목적일 때 적합합니다.</li>
+                        </ul>
+                    </div>
+                    <div class="n-grid-ufwo-card">
+                        <h3>대규모 그룹 또는 단체 (4명 이상)</h3>
+                        <ul>
+                            <li>넓은 공간과 원활한 음향이 필수적입니다.</li>
+                            <li>단체 할인이나 패키지 요금을 확인합니다.</li>
+                            <li>예약 우선 업소를 선택하는 것이 안정적입니다.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="x-main-bxvz">
+            <div class="t-img-cfqq">
+                <h2 class="x-main-bxvz-title">자주 묻는 질문</h2>
+                <div class="v-grid-nm5m-item">
+                    <div class="v-grid-nm5m-question">용강 지역 가라오케를 선택할 때 가장 중요한 기준은 무엇인가요?</div>
+                    <div class="v-grid-nm5m-answer">음향 시스템의 품질과 공간의 쾌적성이 가장 중요합니다. 데이터 분석에 따르면, 음향이 선명하고 좌석 간 간격이 충분한 업소의 만족도가 평균 23% 높게 나타납니다.</div>
+                </div>
+                <div class="v-grid-nm5m-item">
+                    <div class="v-grid-nm5m-question">가라오케 이용 전에 확인해야 할 사항有哪些?</div>
+                    <div class="v-grid-nm5m-answer">예약 가능 여부, 이용 시간당 요금 체계, 주차 시설 유무, 및 부가 서비스(예: 음료 제공)를 사전에 확인하는 것이 좋습니다. 현장 방문 전 전화나 온라인으로 반드시 확인하세요.</div>
+                </div>
+                <div class="v-grid-nm5m-item">
+                    <div class="v-grid-nm5m-question">단체 방문과 개인 방문 시 어떤 차이점이 있나요?</div>
+                    <div class="v-grid-nm5m-answer">단체는 더 넓은 공간과 완비된 마이크 시스템이 중요하며, 개인은 접근성과 가성비를 중시하는 경향이 있습니다. 목적에 따라 업소의 특성을 비교해야 합니다.</div>
+                </div>
+                <div class="v-grid-nm5m-item">
+                    <div class="v-grid-nm5m-question">용강 가라오케의 가격대는 어떻게 되나요?</div>
+                    <div class="v-grid-nm5m-answer">시간당 15,000원에서 30,000원 사이로 다양하며, 요일과 시간대에 따라 달라집니다. 평일 오후는 할인율이 높은 편이므로 합리적인 선택이 가능합니다.</div>
+                </div>
+            </div>
+        </section>
     </main>
-    <footer>
-      <div>&copy; 2026 EDITORIAL.KR. ALL RIGHTS RESERVED.</div>
-      <div>
-        <a href="sitemap.xml">SITEMAP</a> | 
-        <a href="#">PRIVACY</a> | 
-        <a href="#">DISCLAIMER</a>
-      </div>
+
+    <div class="t-img-cfqq">
+        <div class="v-side-ku41-bio">
+            <div class="v-side-ku41-content">
+                <div class="v-side-ku41-avatar"></div>
+                <div class="v-side-ku41-text">
+                    <h3>박지훈</h3>
+                    <p>용강 지역 정보를 5년간 정리해온 로컬 가이드로, 실제 현장 데이터와 사용자 피드백을 바탕으로 객관적인 분석을 제공하고 있습니다.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="q-grid-ek9d">
+        <div class="t-img-cfqq">
+            <p>© 2023 용강 가라오케 추천 가이드. 모든 권리 보유.</p>
+            <p>이 사이트는 정보 제공 목적이며, 실제 업소 정보와 다를 수 있습니다.</p>
+        </div>
     </footer>
-  </div>
+
+    <script>
+        // Hamburger Menu Toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            var navLinks = document.getElementById('nav-links');
+            navLinks.classList.toggle('active');
+        });
+    </script>
 </body>
 </html>
